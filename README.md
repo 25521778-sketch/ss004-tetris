@@ -51,8 +51,8 @@ ss004-tetris/
    ```bash
    git checkout main && git pull origin main
    git checkout -b feature/<ten-feature>
-   #kiểm tra nhánh mới tạo
-   git status 
+   #kiểm tra trạng thái nhánh
+   git status
    # code & test...
    git add . && git commit -m "feat: <mo ta ngan>"
    git push -u origin feature/<ten-feature>
