@@ -1,7 +1,7 @@
 # SS004.R11 – Đồ án cuối kì: Game Tetris (Python)
-
-Đồ án cuối kỳ môn Kỹ năng nghề nghiệp: xây dựng trò chơi **Tetris** chạy trên Windows Terminal bằng **Python** chỉ dùng thư viện chuẩn.
-
+## Giới thiệu
+**SS004 Tetris** là repository lưu trữ mã nguồn, tài liệu và quy trình phát triển cho đồ án cuối kỳ môn **Kỹ năng nghề nghiệp (SS004.R11)** tại Trường Đại học Công nghệ Thông tin (UIT – ĐHQG-HCM). Không chỉ dừng lại ở việc lập trình, dự án còn là môi trường thực hành quy trình làm việc nhóm chuyên nghiệp: quản lý mã nguồn qua GitHub (nhánh tính năng & Pull Request), phân công tiến độ trên Trello, đồng bộ thông báo tự động qua Slack và chuẩn hóa tài liệu kỹ thuật bằng LaTeX trên Overleaf.
+Về sản phẩm, đây là phiên bản **Tetris** chạy trực tiếp trên giao diện dòng lệnh (Windows Terminal) được xây dựng **100% bằng thư viện chuẩn của Python** mà không cần cài đặt thêm bất kỳ framework hay thư viện đồ họa bên ngoài nào (như Pygame). Bằng cách kết hợp Win32 API (`kernel32`/`user32`), `msvcrt` và bảng màu ANSI, trò chơi mang lại trải nghiệm điều khiển thời gian thực mượt mà ngay trên console. Lối chơi giữ trọn tinh thần xếp gạch kinh điển nhưng được nâng cấp theo tiêu chuẩn Tetris hiện đại — từ cơ chế chia khối công bằng (7-Bag), xoay sát tường (Wall-kick), dự đoán vị trí rơi (Ghost Piece) cho đến hệ thống tính điểm Combo, tự động tăng tốc theo cấp độ và lưu trữ bảng xếp hạng Top 10 cục bộ.
 ## Tính năng chính
 - **Gameplay chuẩn hóa:** 7 loại khối (`I, O, T, S, Z, J, L`) sinh theo cơ chế **7-Bag Randomizer**, xoay theo 2 chiều kèm **Wall-kick**, **Ghost Piece**, **Next Block** và **Hold Piece**.
 - **3 mức độ khó:** `EASY`, `NORMAL`, `HARD`, tự động tăng tốc độ rơi theo số hàng đã xóa.
@@ -51,6 +51,8 @@ ss004-tetris/
    ```bash
    git checkout main && git pull origin main
    git checkout -b feature/<ten-feature>
+   #kiểm tra trạng thái nhánh
+   git status
    # code & test...
    git add . && git commit -m "feat: <mo ta ngan>"
    git push -u origin feature/<ten-feature>
